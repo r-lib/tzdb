@@ -1,5 +1,7 @@
 # tzdb (development version)
 
+* Updated the time zone database to 2026f (#46).
+
 # tzdb 0.5.0
 
 * Updated the time zone database to 2025a (#37).
